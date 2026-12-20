@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/ATLAS.mp4" }
+  ],
+  "headers": [
+    {
+      "source": "/",
+      "headers": [
+        { "key": "Content-Type", "value": "video/mp4" },
+        { "key": "Content-Disposition", "value": "inline; filename=\"ATLAS.mp4\"" }
+      ]
+    }
+  ]
+}
